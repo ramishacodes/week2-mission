@@ -2,7 +2,7 @@ Customer_name = input("customer name: ")
 Total_unit = input("total unit: ")
 Demand_charge = 50.00 
 
-if float(Total_unit) >=1 and float(Total_unit) <= 75:
+if float(Total_unit) >=0 and float(Total_unit) <= 75:
     bill = (float(Total_unit) * 5.00) + Demand_charge 
     VAT = bill * 0.05
     total_bill = bill + VAT 
